@@ -108,6 +108,6 @@ npm run test:e2e
 
 ---
 
-## Licensing Note
+## License
 
-`package.json` declares `"license": "MIT"` and [docs/LICENSES.md](docs/LICENSES.md) documents `CC0-1.0` for the built-in procedural asset library and third-party NPM licenses. No root `LICENSE` file is included pending final author confirmation of the `MIT` license declaration.
+MIT License — see [LICENSE](LICENSE). Built-in procedural starter assets (`src/modules/assets/`) are released under `CC0-1.0` and third-party NPM licenses are documented in [docs/LICENSES.md](docs/LICENSES.md).
