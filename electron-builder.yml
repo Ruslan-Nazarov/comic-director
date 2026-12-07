@@ -1,0 +1,30 @@
+appId: com.comicdirector.app
+productName: Comic Director
+copyright: Copyright © 2026 Comic Director Studio
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+asar: true
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  signAndEditExecutable: false
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+portable:
+  artifactName: "${productName}-${version}-portable.exe"
+publish:
+  provider: generic
+  url: http://127.0.0.1/updates
